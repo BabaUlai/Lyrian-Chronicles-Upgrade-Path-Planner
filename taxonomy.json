@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "notes": "Categories are the filter chips. Effects are the search axes. A keyword keeps its original id, indexId, keywordId, name, and HTML description.",
+  "polarities": [
+    {
+      "id": "negative",
+      "name": "Harmful",
+      "symbol": "−",
+      "color": "#B42318"
+    },
+    {
+      "id": "positive",
+      "name": "Helpful",
+      "symbol": "+",
+      "color": "#067647"
+    },
+    {
+      "id": "neutral",
+      "name": "Rule",
+      "symbol": "·",
+      "color": "#475467"
+    }
+  ],
+  "categories": [
+    {
+      "id": "damage",
+      "name": "Damage",
+      "symbol": "♥",
+      "color": "#B42318",
+      "textColor": "#FFFFFF",
+      "description": "Deals damage, sets a damage floor, or changes how damage is applied."
+    },
+    {
+      "id": "healing",
+      "name": "Healing",
+      "symbol": "✚",
+      "color": "#067647",
+      "textColor": "#FFFFFF",
+      "description": "Restores hit points."
+    },
+    {
+      "id": "action-points",
+      "name": "Action points",
+      "symbol": "◆",
+      "color": "#B54708",
+      "textColor": "#FFFFFF",
+      "description": "Changes AP, AP recovery, maximum AP, or AP cost."
+    },
+    {
+      "id": "reaction-points",
+      "name": "Reaction points",
+      "symbol": "↩",
+      "color": "#C4320A",
+      "textColor": "#FFFFFF",
+      "description": "Changes RP, maximum RP, or the RP cost of a reaction."
+    },
+    {
+      "id": "mana",
+      "name": "Mana",
+      "symbol": "✶",
+      "color": "#088AB2",
+      "textColor": "#FFFFFF",
+      "description": "Changes mana cost or the cost to dispel."
+    },
+    {
+      "id": "accuracy",
+      "name": "Accuracy",
+      "symbol": "◎",
+      "color": "#175CD3",
+      "textColor": "#FFFFFF",
+      "description": "Changes accuracy, auto-hit, or how an attack roll is shared."
+    },
+    {
+      "id": "evasion",
+      "name": "Evasion",
+      "symbol": "◇",
+      "color": "#3538CD",
+      "textColor": "#FFFFFF",
+      "description": "Changes evasion or how an attack meets evasion."
+    },
+    {
+      "id": "guard",
+      "name": "Guard",
+      "symbol": "▣",
+      "color": "#344054",
+      "textColor": "#FFFFFF",
+      "description": "Changes guard or whether guard reduces the attack."
+    },
+    {
+      "id": "crit",
+      "name": "Crit",
+      "symbol": "★",
+      "color": "#B54708",
+      "textColor": "#FFFFFF",
+      "description": "Changes the crit threshold."
+    },
+    {
+      "id": "movement",
+      "name": "Movement",
+      "symbol": "→",
+      "color": "#0E7090",
+      "textColor": "#FFFFFF",
+      "description": "Changes speed, forced movement, or how movement works."
+    },
+    {
+      "id": "control",
+      "name": "Control",
+      "symbol": "⊘",
+      "color": "#6927DA",
+      "textColor": "#FFFFFF",
+      "description": "Denies actions, locks a target, or forces a reaction."
+    },
+    {
+      "id": "stealth",
+      "name": "Stealth and sight",
+      "symbol": "◉",
+      "color": "#444CE7",
+      "textColor": "#FFFFFF",
+      "description": "Hiding, detection, cover, or sight."
+    },
+    {
+      "id": "attack",
+      "name": "Attack rule",
+      "symbol": "⚔",
+      "color": "#B42318",
+      "textColor": "#FFFFFF",
+      "description": "Changes how an attack is rolled, targeted, or reacted to."
+    },
+    {
+      "id": "limit",
+      "name": "Usage limit",
+      "symbol": "1",
+      "color": "#475467",
+      "textColor": "#FFFFFF",
+      "description": "Caps how often an ability or effect can be active."
+    },
+    {
+      "id": "equipment",
+      "name": "Equipment",
+      "symbol": "⚒",
+      "color": "#93370D",
+      "textColor": "#FFFFFF",
+      "description": "Changes a weapon, armor, or shield."
+    },
+    {
+      "id": "tag",
+      "name": "Tag",
+      "symbol": "#",
+      "color": "#667085",
+      "textColor": "#FFFFFF",
+      "description": "Labels an ability. Does not itself change a number."
+    },
+    {
+      "id": "state",
+      "name": "State check",
+      "symbol": "?",
+      "color": "#026AA2",
+      "textColor": "#FFFFFF",
+      "description": "A condition the rules check, not a debuff that is applied."
+    }
+  ],
+  "axes": [
+    {
+      "id": "hp",
+      "name": "Hit points",
+      "symbol": "♥",
+      "directions": [
+        "damage",
+        "heal",
+        "floor",
+        "multiply"
+      ]
+    },
+    {
+      "id": "ap",
+      "name": "Action points",
+      "symbol": "◆",
+      "directions": [
+        "lose",
+        "decrease-max",
+        "set",
+        "increase-cost",
+        "decrease-cost",
+        "spend"
+      ]
+    },
+    {
+      "id": "rp",
+      "name": "Reaction points",
+      "symbol": "↩",
+      "directions": [
+        "set",
+        "decrease-max",
+        "increase-cost",
+        "restore"
+      ]
+    },
+    {
+      "id": "mana",
+      "name": "Mana",
+      "symbol": "✶",
+      "directions": [
+        "decrease-cost",
+        "increase-cost"
+      ]
+    },
+    {
+      "id": "accuracy",
+      "name": "Accuracy",
+      "symbol": "◎",
+      "directions": [
+        "decrease",
+        "increase",
+        "auto-hit",
+        "auto-miss",
+        "share-roll"
+      ]
+    },
+    {
+      "id": "evasion",
+      "name": "Evasion",
+      "symbol": "◇",
+      "directions": [
+        "decrease",
+        "replace",
+        "ignore-bonus",
+        "match"
+      ]
+    },
+    {
+      "id": "guard",
+      "name": "Guard",
+      "symbol": "▣",
+      "directions": [
+        "decrease",
+        "increase",
+        "ignore",
+        "ignore-partial"
+      ]
+    },
+    {
+      "id": "crit",
+      "name": "Crit",
+      "symbol": "★",
+      "directions": [
+        "decrease-threshold"
+      ]
+    },
+    {
+      "id": "movement",
+      "name": "Movement",
+      "symbol": "→",
+      "directions": [
+        "decrease",
+        "prevent",
+        "ignore-block",
+        "no-opportunity",
+        "replace",
+        "require"
+      ]
+    },
+    {
+      "id": "actions",
+      "name": "Actions",
+      "symbol": "⊘",
+      "directions": [
+        "deny",
+        "restrict-weapon",
+        "restrict-target",
+        "force-target",
+        "interrupt"
+      ]
+    },
+    {
+      "id": "visibility",
+      "name": "Visibility",
+      "symbol": "◉",
+      "directions": [
+        "hide",
+        "reveal",
+        "ignore-cover"
+      ]
+    },
+    {
+      "id": "stats",
+      "name": "Stats",
+      "symbol": "−",
+      "directions": [
+        "decrease"
+      ]
+    },
+    {
+      "id": "usage",
+      "name": "Usage",
+      "symbol": "1",
+      "directions": [
+        "cap",
+        "allow-repeat",
+        "exclusive"
+      ]
+    },
+    {
+      "id": "removal",
+      "name": "Removal",
+      "symbol": "×",
+      "directions": [
+        "spend-to-remove",
+        "harder",
+        "special-only"
+      ]
+    },
+    {
+      "id": "opportunity",
+      "name": "Opportunity",
+      "symbol": "!",
+      "directions": [
+        "provoke",
+        "prevent"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "name": "summary",
+      "use": "One line for a result card."
+    },
+    {
+      "name": "descriptionText",
+      "use": "Original rule with HTML removed, for search and display."
+    },
+    {
+      "name": "primaryCategory",
+      "use": "The chip to show. Color and symbol come from this category."
+    },
+    {
+      "name": "categories",
+      "use": "Primary plus secondary chips. Filter with any match."
+    },
+    {
+      "name": "polarity",
+      "use": "Harmful, helpful, or a rule that is neither."
+    },
+    {
+      "name": "effects",
+      "use": "Filter by axis and direction. Example: axis=ap and direction=decrease-max."
+    },
+    {
+      "name": "searchText",
+      "use": "Lowercase blob of name, summary, rule, categories, and effects."
+    }
+  ]
+}
